@@ -1,1 +1,4 @@
 data/
+# Ignore .venv and Jupyter checkpoints
+.venv/
+.ipynb_checkpoints/
