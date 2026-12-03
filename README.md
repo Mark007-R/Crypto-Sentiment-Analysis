@@ -99,7 +99,7 @@ data/
 git clone https://github.com/Mark007-R/Crypto-Sentiment-Analysis.git
 cd Crypto-Sentiment-Analysis
 python -m venv .venv
-# Windows: .venv\Scriptsctivate    macOS/Linux: source .venv/bin/activate
+# Windows: .venv\Scripts\activate    macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
 jupyter notebook Analysis.ipynb
 ```
